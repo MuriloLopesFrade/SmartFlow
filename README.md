@@ -225,5 +225,5 @@ Este projeto é também o meu laboratório de aprendizado em back-end: modelagem
 
 ## Autor
 
-**[Seu nome]**
-[LinkedIn](https://www.linkedin.com/in/seu-perfil) · [GitHub](https://github.com/seu-usuario)
+**Murilo Frade**
+[LinkedIn](www.linkedin.com/in/murilolopesfrade) · [GitHub]([https://github.com/seu-usuario](https://github.com/MuriloLopesFrade))
